@@ -1,0 +1,8 @@
+{
+  "name": "color-reply",
+  "version": "0.1.0",
+  "description": "Colorize Claude Code replies in the terminal: bold in pink, inline code in green, numbers and headings in blue. 終端機回答上色：粗體粉紅、行內程式碼綠、編號與標題藍。",
+  "author": { "name": "elvis-ntu" },
+  "license": "MIT",
+  "repository": "https://github.com/elvis-ntu/claude-color-reply"
+}

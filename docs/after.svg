@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" font-family="Consolas, 'Cascadia Mono', 'Noto Sans Mono CJK TC', 'Microsoft JhengHei', monospace" font-size="17">
+  <rect width="640" height="230" rx="10" fill="#181818"/>
+  <text x="24" y="28" fill="#8a8a8a" font-size="13">After (color-reply)</text>
+  <text x="24" y="56" xml:space="preserve"><tspan fill="#d4d4d4">Fixed it. </tspan><tspan fill="#ff6b9d" font-weight="bold">The root cause was a stale cache</tspan><tspan fill="#d4d4d4">, now cleared.</tspan></text>
+  <text x="24" y="86" xml:space="preserve"></text>
+  <text x="24" y="116" xml:space="preserve"><tspan fill="#5b9cf5">1. </tspan><tspan fill="#d4d4d4">Open </tspan><tspan fill="#7ee787">settings.json</tspan><tspan fill="#d4d4d4">.</tspan></text>
+  <text x="24" y="146" xml:space="preserve"><tspan fill="#5b9cf5">2. </tspan><tspan fill="#d4d4d4">Add the </tspan><tspan fill="#7ee787">workbench.colorCustomizations</tspan><tspan fill="#d4d4d4"> block.</tspan></text>
+  <text x="24" y="176" xml:space="preserve"><tspan fill="#5b9cf5">3. </tspan><tspan fill="#d4d4d4">Save, then </tspan><tspan fill="#ff6b9d" font-weight="bold">reload the window</tspan><tspan fill="#d4d4d4">.</tspan></text>
+  <text x="24" y="214" fill="#6a6a6a" font-size="12">Illustration, not a real screenshot</text>
+</svg>

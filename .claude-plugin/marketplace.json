@@ -1,0 +1,5 @@
+{
+  "name": "claude-color-reply",
+  "owner": { "name": "elvis-ntu" },
+  "plugins": [{ "name": "color-reply", "source": "./" }]
+}
