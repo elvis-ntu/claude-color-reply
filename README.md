@@ -45,14 +45,37 @@ Start a new reply (or a new session) and the colors apply to later replies. Repl
 - Because the mod redraws the reply text itself, line wrapping, scrolling or copying may differ slightly from the built-in look.
 - It parses a small subset of Markdown (`**bold**`, `` `code` ``, `1.` lists, `#` headings). Anything else is shown as plain text.
 
-## Change the colors
+## Palettes and switching
 
-Edit the three constants at the top of `hooks/register.tsx`:
+Six palettes are built in. `candy` (pink / green / blue) is the default.
+
+![palettes](docs/palettes.svg)
+
+| Name | Mood | Bold | Code | Numbers |
+|------|------|------|------|---------|
+| `candy` | pink, green, blue | `#ff6b9d` | `#7ee787` | `#5b9cf5` |
+| `sakura` | soft cherry-blossom night | `#f7a8c4` | `#a8e6cf` | `#9db4ff` |
+| `ocean` | mint and sky | `#5eead4` | `#7dd3fc` | `#c4b5fd` |
+| `sunset` | warm orange and gold | `#ff9e64` | `#f9d56e` | `#ff7a93` |
+| `forest` | lantern gold and moss | `#e6c07b` | `#8fd694` | `#6fb7a8` |
+| `neon` | high-saturation neon | `#ff4fd8` | `#39ff88` | `#3ec9ff` |
+
+Switch inside Claude Code:
+
+```
+/color-reply list      # show the palettes and the current one
+/color-reply sakura    # switch to a palette
+/color-reply off       # turn coloring off
+```
+
+The choice is saved between sessions and applies to new replies. All hex values are original to this project; the names only describe a mood and do not copy any existing theme.
+
+## Add your own palette
+
+Add one line to `PALETTES` at the top of `hooks/register.tsx`:
 
 ```ts
-const PINK = '#ff6b9d'
-const GREEN = '#7ee787'
-const BLUE = '#5b9cf5'
+mine: { label: 'My palette', bold: '#ff6b9d', code: '#7ee787', num: '#5b9cf5' },
 ```
 
 ## Files

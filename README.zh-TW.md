@@ -45,14 +45,37 @@ claude plugin install color-reply --marketplace elvis-ntu/claude-color-reply
 - 因為 mod 自己重畫回答文字，自動換行、捲動或複製的行為，可能和內建畫法略有不同。
 - 只解析少數 Markdown 語法（`**粗體**`、`` `程式碼` ``、`1.` 清單、`#` 標題），其他語法會當成一般文字顯示。
 
-## 修改顏色
+## 配色與切換
 
-編輯 `hooks/register.tsx` 最上方的三個常數：
+內建六組配色，預設是 `candy`（粉紅、綠、藍）。
+
+![palettes](docs/palettes.svg)
+
+| 名稱 | 氛圍 | 粗體 | 程式碼 | 編號 |
+|------|------|------|--------|------|
+| `candy` | 粉紅、綠、藍 | `#ff6b9d` | `#7ee787` | `#5b9cf5` |
+| `sakura` | 柔和的櫻花夜 | `#f7a8c4` | `#a8e6cf` | `#9db4ff` |
+| `ocean` | 薄荷與天空藍 | `#5eead4` | `#7dd3fc` | `#c4b5fd` |
+| `sunset` | 溫暖橘與金 | `#ff9e64` | `#f9d56e` | `#ff7a93` |
+| `forest` | 燈籠金與苔綠 | `#e6c07b` | `#8fd694` | `#6fb7a8` |
+| `neon` | 高飽和霓虹 | `#ff4fd8` | `#39ff88` | `#3ec9ff` |
+
+在 Claude Code 裡切換：
+
+```
+/color-reply list      # 列出配色與目前使用的
+/color-reply sakura    # 切換配色
+/color-reply off       # 關閉上色
+```
+
+選擇會跨 session 保留，套用在之後的新回答。所有色碼都是本專案原創，名稱只描述氛圍，沒有抄襲任何既有主題。
+
+## 新增自己的配色
+
+在 `hooks/register.tsx` 最上方的 `PALETTES` 加一行：
 
 ```ts
-const PINK = '#ff6b9d'
-const GREEN = '#7ee787'
-const BLUE = '#5b9cf5'
+mine: { label: '我的配色', bold: '#ff6b9d', code: '#7ee787', num: '#5b9cf5' },
 ```
 
 ## 檔案說明
