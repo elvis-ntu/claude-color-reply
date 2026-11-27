@@ -8,15 +8,15 @@
   <text x="120" y="86" fill="#9db4ff">1. </text><text x="152" y="86" fill="#f7a8c4" font-weight="bold">bold</text>
   <text x="212" y="86" fill="#a8e6cf">inline code</text>
   <text x="24" y="120" fill="#8a8a8a">ocean</text>
-  <text x="120" y="120" fill="#c4b5fd">1. </text><text x="152" y="120" fill="#5eead4" font-weight="bold">bold</text>
+  <text x="120" y="120" fill="#fde68a">1. </text><text x="152" y="120" fill="#5eead4" font-weight="bold">bold</text>
   <text x="212" y="120" fill="#7dd3fc">inline code</text>
   <text x="24" y="154" fill="#8a8a8a">sunset</text>
-  <text x="120" y="154" fill="#ff7a93">1. </text><text x="152" y="154" fill="#ff9e64" font-weight="bold">bold</text>
+  <text x="120" y="154" fill="#7dd3a8">1. </text><text x="152" y="154" fill="#ff9e64" font-weight="bold">bold</text>
   <text x="212" y="154" fill="#f9d56e">inline code</text>
   <text x="24" y="188" fill="#8a8a8a">forest</text>
   <text x="120" y="188" fill="#6fb7a8">1. </text><text x="152" y="188" fill="#e6c07b" font-weight="bold">bold</text>
   <text x="212" y="188" fill="#8fd694">inline code</text>
   <text x="24" y="222" fill="#8a8a8a">neon</text>
-  <text x="120" y="222" fill="#3ec9ff">1. </text><text x="152" y="222" fill="#ff4fd8" font-weight="bold">bold</text>
-  <text x="212" y="222" fill="#39ff88">inline code</text>
+  <text x="120" y="222" fill="#ffe14d">1. </text><text x="152" y="222" fill="#c6ff3d" font-weight="bold">bold</text>
+  <text x="212" y="222" fill="#3ec9ff">inline code</text>
 </svg>

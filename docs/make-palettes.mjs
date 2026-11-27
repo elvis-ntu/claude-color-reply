@@ -4,10 +4,10 @@ import { writeFileSync } from 'node:fs'
 const P = [
   ['candy', '#ff6b9d', '#7ee787', '#5b9cf5'],
   ['sakura', '#f7a8c4', '#a8e6cf', '#9db4ff'],
-  ['ocean', '#5eead4', '#7dd3fc', '#c4b5fd'],
-  ['sunset', '#ff9e64', '#f9d56e', '#ff7a93'],
+  ['ocean', '#5eead4', '#7dd3fc', '#fde68a'],
+  ['sunset', '#ff9e64', '#f9d56e', '#7dd3a8'],
   ['forest', '#e6c07b', '#8fd694', '#6fb7a8'],
-  ['neon', '#ff4fd8', '#39ff88', '#3ec9ff'],
+  ['neon', '#c6ff3d', '#3ec9ff', '#ffe14d'],
 ]
 
 const rows = P.map(([n, b, c, k], i) => {
